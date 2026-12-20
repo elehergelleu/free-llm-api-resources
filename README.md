@@ -61,6 +61,12 @@
 
 `免费大模型 API` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
+## 相关导航
+
+- [free-llm-api-resources](https://github.com/elehergelleu/free-llm-api-resources) — 免费 LLM API 资源导航
+- [awesome-ctf-pentest-tools](https://github.com/elehergelleu/awesome-ctf-pentest-tools) — CTF 与渗透测试工具导航
+- [个人主页](https://github.com/elehergelleu) · [导航站](https://elehergelleu.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
